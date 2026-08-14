@@ -1,0 +1,11 @@
+# Ignore python artifacts
+__pycache__/
+*.pyc
+.env
+
+# data and models
+data/
+models/
+
+# Jupyter
+.ipynb_checkpoints/

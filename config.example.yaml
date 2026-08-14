@@ -1,0 +1,6 @@
+# Example config
+
+# Set your football-data.org API key as an environment variable, do NOT commit it.
+# export FOOTBALL_DATA_API_KEY="your_key_here"
+
+# Optionally, you can add other provider keys here in future.

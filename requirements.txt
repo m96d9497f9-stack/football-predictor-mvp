@@ -1,0 +1,11 @@
+requests
+pandas
+scikit-learn
+xgboost
+joblib
+python-dotenv
+beautifulsoup4
+lxml
+tqdm
+matplotlib
+seaborn
